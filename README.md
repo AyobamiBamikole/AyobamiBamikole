@@ -36,3 +36,6 @@ I am open to **data analyst roles** and **freelance projects** — including das
 - Telegram: [t.me/AyobamiBamikole](https://t.me/AyobamiBamikole)
 - Email: [ayobamibamikole729@gmail.com](mailto:ayobamibamikole729@gmail.com)
 - GitHub: [github.com/AyobamiBamikole](https://github.com/AyobamiBamikole)
+- Portfolio: [Ayobami Bamikole Portfolio](https://muse.ai/s/ayobami-bamikole-portfolio-website-xwxu6xs1cgxwxnxl2/ijmEE29dbdpn8EAJW8JOQKVGSrZ4lTX37SNvwqidqpE)
+- X (Twitter): [@Ayobambam729](https://x.com/Ayobambam729)
+- Facebook: [facebook.com/profile.php?id=61597551906883](https://www.facebook.com/profile.php?id=61597551906883)
